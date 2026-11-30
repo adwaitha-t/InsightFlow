@@ -1,0 +1,6 @@
+order_id,product,category,region,sales,profit
+1001,Laptop,Electronics,East,55000,8000
+1002,Phone,Electronics,West,25000,4000
+1003,Chair,Furniture,North,7000,1200
+1004,Desk,Furniture,South,12000,2500
+1005,Tablet,Electronics,East,18000,3000

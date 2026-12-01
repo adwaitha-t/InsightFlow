@@ -56,7 +56,7 @@ Install the following before running the project:
 - Git
 Setup and Run
 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/InsightFlow.git
+git clone https://github.com/adwaitha-t/InsightFlow.git
 cd InsightFlow
 2. Configure the database
 Create a SQL Server database named:
